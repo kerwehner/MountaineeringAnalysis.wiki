@@ -16,7 +16,7 @@
 <hr data-start="1081" data-end="1084">
 <h1 data-section-id="64gtw9" data-start="1086" data-end="1106">Deaths by Mountain</h1>
 
-![Deaths by Mountain](../images/deathsbymountain10.png)
+![Deaths by Mountain](images/deathsbymountain10.png)
 
 <p data-start="1108" data-end="1246">Certain mountains account for a disproportionate number of fatalities due to their popularity, technical difficulty, and extreme altitude.</p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
@@ -44,37 +44,37 @@
 
 #### Deaths by Nationality
 
-<p data-start="2321" data-end="2373"><img alt="Deaths by Nationality" data-start="2321" data-end="2373" src="../images/bynationality15.png"></p>
+<p data-start="2321" data-end="2373"><img alt="Deaths by Nationality" data-start="2321" data-end="2373" src="images/bynationality15.png"></p>
 
 <p data-start="2375" data-end="2519">Nepal has the highest number of fatalities, reflecting the large number of <strong data-start="2450" data-end="2480">Sherpa climbers and guides</strong> who support high-altitude expeditions.</p>
 <hr data-start="2521" data-end="2524">
 
 <h1 data-section-id="dlt69t" data-start="2526" data-end="2548">Fatalities Over Time</h1>
 <p data-start="2550" data-end="2634">Mountaineering deaths have increased over the decades, particularly after the 1970s.</p>
-<p data-start="2636" data-end="2676"><img alt="Deaths Over Time" data-start="2636" data-end="2676" src="../images/overtime.png"></p>
+<p data-start="2636" data-end="2676"><img alt="Deaths Over Time" data-start="2636" data-end="2676" src="images/overtime.png"></p>
 <p data-start="2678" data-end="2838">The rise in fatalities corresponds closely with the <strong data-start="2730" data-end="2803">commercialization and growing popularity of high-altitude expeditions</strong>, especially on peaks like Everest.</p>
 
 <hr data-start="2840" data-end="2843">
 <h1 data-section-id="639yr9" data-start="2845" data-end="2864">Seasonal Patterns</h1>
 <p data-start="2866" data-end="2923">Mountaineering fatalities show a strong seasonal pattern.</p>
-<p data-start="2925" data-end="2972"><img alt="Seasonal Pattern" data-start="2925" data-end="2972" src="../images/seasonalpattern.png"></p>
+<p data-start="2925" data-end="2972"><img alt="Seasonal Pattern" data-start="2925" data-end="2972" src="images/seasonalpattern.png"></p>
 <p data-start="2974" data-end="3131">Deaths peak in <strong data-start="2989" data-end="2996">May</strong>, which coincides with the main Himalayan climbing window when weather conditions are most favorable and expedition traffic is highest.</p>
 
 <hr data-start="3133" data-end="3136">
 <h1 data-section-id="1ykkaxt" data-start="3138" data-end="3155">Causes of Death</h1>
 <p data-start="3157" data-end="3274">The most common causes of mountaineering fatalities are related to environmental hazards and extreme physical strain. Avalanches are hard to predict and altitude sickness can happen at any point on these mountains.</p>
 
-<p data-start="3276" data-end="3319"><img alt="Top Causes of Death" data-start="3276" data-end="3319" src="../images/causes15.png"></p>
+<p data-start="3276" data-end="3319"><img alt="Top Causes of Death" data-start="3276" data-end="3319" src="images/causes15.png"></p>
 
 #### Top Causes of Death
 
-<p data-start="3345" data-end="3395"><img alt="Top Causes Pie Chart" data-start="3345" data-end="3395" src="../images/deathcausespie.png"></p>
+<p data-start="3345" data-end="3395"><img alt="Top Causes Pie Chart" data-start="3345" data-end="3395" src="images/deathcausespie.png"></p>
 <p data-start="3397" data-end="3506"><strong data-start="3397" data-end="3421">Avalanches and falls</strong> are among the leading causes, followed by altitude-related illnesses and exhaustion.</p>
 
 <hr data-start="3508" data-end="3511">
 <h1 data-section-id="1azbky9" data-start="3513" data-end="3542">Causes of Death by Mountain</h1>
 <p data-start="3544" data-end="3667">Different mountains present different risks. The chart below compares causes of death across the five most fatal mountains.</p>
-<p data-start="3669" data-end="3733"><img alt="Grouped Causes by Mountain" data-start="3669" data-end="3733" src="../images/groupeddeathbymountain.png"></p>
+<p data-start="3669" data-end="3733"><img alt="Grouped Causes by Mountain" data-start="3669" data-end="3733" src="images/groupeddeathbymountain.png"></p>
 
 <p data-start="3735" data-end="3752">Key observations:</p>
 <ul data-start="3754" data-end="4161">
