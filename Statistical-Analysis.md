@@ -16,8 +16,6 @@
 <hr data-start="1081" data-end="1084">
 <h1 data-section-id="64gtw9" data-start="1086" data-end="1106">Deaths by Mountain</h1>
 
-![Deaths by Mountain](images/deathsbymountain10.png)
-
 <p data-start="1108" data-end="1246">Certain mountains account for a disproportionate number of fatalities due to their popularity, technical difficulty, and extreme altitude.</p>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 
