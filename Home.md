@@ -43,7 +43,7 @@ Explore fatal incidents geographically across Himalayan peaks.
 
 ### 📊 Statistical Analysis
 
-➡️ **[View Page →](Statistical-Analysis)**
+➡️ **[View Page →](Statistical-Analysis.md)**
 
 Examines fatality patterns by:
 
@@ -59,7 +59,7 @@ This section establishes the **baseline statistical patterns** behind Himalayan 
 
 ### 🌦️ Everest Weather Analysis
 
-➡️ **[View Page →](Everest-Weather-Analysis)**
+➡️ **[View Page →](Everest-Weather-Analysis.md)**
 
 Analyzes the relationship between **weather conditions and fatal incidents on Everest**, including:
 
@@ -74,7 +74,7 @@ The analysis explores how environmental conditions influence summit attempts and
 
 ### 🤖 Everest Machine Learning
 
-➡️ **[View Page →](Everest-Machine-Learning)**
+➡️ **[View Page →](Everest-Machine-Learning.md)**
 
 Applies machine learning models to **Everest fatalities combined with weather data** to explore predictive patterns between:
 
@@ -86,7 +86,7 @@ Applies machine learning models to **Everest fatalities combined with weather da
 
 ### 🧠 Himalayan Machine Learning & Trend Analysis
 
-➡️ **[View Page →](Himalayans-Machine-Learning)**
+➡️ **[View Page →](Himalayans-Machine-Learning.md)**
 
 Expands the analysis across **all major Himalayan peaks**, using regression models and machine learning to investigate:
 
