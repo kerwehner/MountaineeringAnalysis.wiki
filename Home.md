@@ -1,150 +1,107 @@
-# Mountain Deaths Analysis - Full Documentation
-
-Welcome to the complete analysis documentation for the Mountain Deaths Statistical and Machine Learning Study.
-
-## Quick Navigation
-
-📊 **[Statistical Analysis](Statistical-Analysis)** - Regression models, trends, and predictions  
-🤖 **[Machine Learning Results](Machine-Learning)** - Classification and prediction models  
-🏔️ **[Expedition Company Analysis](Expedition-Analysis)** - Independent vs Commercial comparison  
-☁️ **[Weather Analysis](Weather-Analysis)** - Impact of weather on deaths  
-📈 **[Visualizations](Visualizations)** - All charts and graphs with detailed explanations  
+## 🏔️ Mountaineering Fatality Analysis
 
 ---
 
-## Project Overview
+### 📊 Overview
 
-This project analyzes over 1,500 mountaineering deaths across the world's highest peaks using statistical methods and machine learning.
+This project analyzes **historical fatalities across major Himalayan peaks** to better understand the factors that contribute to mountaineering accidents. Using expedition records, weather data, and statistical modeling, the study explores how altitude, environmental conditions, and human decision-making interact in one of the most extreme environments on Earth.
 
-### Datasets
+The analysis combines:
 
-**1. Historical Deaths (1900s-2022)**
-- 1,033 deaths across 14 eight-thousanders
-- Variables: Date, nationality, cause of death, mountain, coordinates
-- Span: Over 100 years of data
+- 📈 **Statistical Exploration**
+- 🌦️ **Weather Analysis**
+- 📉 **Regression Mdeling**
+- 🤖 **Machine Learning**
 
-**2. Everest Detailed (2020-2025)**  
-- 500 deaths with enriched data
-- Variables: Age, gender, experience, altitude, location, route, season, weather conditions, expedition company
-- Weather data: Temperature, wind speed, precipitation, humidity, pressure, snow depth
+Rather than focusing only on individual disasters, the project examines long-term patterns across multiple mountains, including:
 
-### Research Questions
-
-1. Are deaths increasing or decreasing over time?
-2. Which mountains are becoming more/less dangerous?
-3. Can we predict cause of death from climber and environmental data?
-4. Do independent climbers face different risks than commercial expeditions?
-5. How much does weather influence fatalities?
-6. Can we predict where on the mountain deaths will occur?
+Everest • K2 • Annapurna • Makalu • Manaslu • Kangchenjunga • Dhaulagiri • and others.
 
 ---
 
-## Main Findings Summary
+### 🔍 Major Patterns Identified
 
-### Deaths Are Increasing Globally
-- Overall trend shows 49.87% variance explained (polynomial model)
-- Statistically significant (p < 0.001)
-- But individual mountains vary widely
+Several consistent themes emerge from the data:
 
-### Individual Outcomes Remain Unpredictable
-- Best ML model: 53% accuracy (14 mountains), 20% accuracy (Everest with weather)
-- Death altitude prediction: Complete failure (R² = -17%)
-- Weather adds minimal predictive power (+1.9%)
+- 🏔️ Fatal incidents increase dramatically at extreme altitude.
+- ⛅ Many accidents occur during **summit pushes within narrow weather windows**, when climbers are most exposed and exhausted.
+- 👥 **Human factors** such as expedition logistics, crowding, and decision-making often influence outcomes as much as environmental hazards.
+- 📈 The growth of **commercial high-altitude expeditions** has significantly increased the number of climbers attempting major peaks.
 
-### The Good Weather Paradox
-- **55% of deaths occur in mild weather** (no extreme conditions)
-- Altitude sickness dominates regardless of weather
-- Perfect conditions create false sense of security
-
-### Commercial vs Independent Climbers
-- Commercial: More altitude sickness deaths
-- Independent: More disorientation/lost deaths
-- Death Zone equally lethal for both
-
-### Everest 2020-2025 Trend
-- Deaths declining ~4 per year
-- 89.63% variance explained by polynomial model
-- Not yet statistically significant (p = 0.052)
+While weather and terrain remain major risks, the data suggests that mountaineering danger is shaped by a **complex interaction between environment, human behavior, and the expanding scale of modern expeditions**.
 
 ---
 
-## Methodology
+### 🗺️ Interactive Map
 
-### Statistical Techniques
-- Linear and polynomial regression
-- Correlation analysis
-- Cross-tabulations
-- Chi-square tests
-- T-tests for group comparisons
+Explore fatal incidents geographically across Himalayan peaks.
 
-### Machine Learning Models
-- Random Forest Classifier
-- Gradient Boosting
-- Decision Trees
-- K-Nearest Neighbors
-- Logistic Regression
-- Naive Bayes
-- Support Vector Machines
-
-### Evaluation Metrics
-- **R²**: Variance explained (regression)
-- **Accuracy**: Correct predictions (classification)
-- **Precision/Recall**: Model performance by category
-- **MAE**: Mean Absolute Error (regression)
-- **P-value**: Statistical significance
+➡️ **[Open Interactive Map](https://github.com/kwehner/MountaineeringAnalysis/blob/main/maps/mountain_deaths_interactive_map.html)**
 
 ---
 
-## Technologies Used
 
-- **Python 3.x** - Core language
-- **pandas** - Data manipulation and analysis
-- **NumPy** - Numerical computations
-- **matplotlib** - Visualizations
-- **seaborn** - Statistical visualizations
-- **scikit-learn** - Machine learning models
-- **scipy** - Statistical tests
-- **cartopy** - Geographic mapping
+### 📊 Statistical Analysis
 
----
+➡️ **[View Page →](Statistical-Analysis)**
 
-## How to Use This Wiki
+Examines fatality patterns by:
 
-**For Quick Insights:**  
-Read the main findings summaries at the top of each page
+- Mountain
+- Cause of Death
+- Altitude
+- Gender
+- Age
 
-**For Deep Understanding:**  
-Work through the Statistical Analysis → Machine Learning → Weather sections in order
-
-**For Specific Topics:**  
-Use the navigation to jump directly to:
-- Expedition company comparisons
-- Weather impacts
-- Individual mountain analyses
-- Visualization galleries
-
-**For Methodology:**  
-Each section includes detailed explanations of methods used
+This section establishes the **baseline statistical patterns** behind Himalayan mountaineering accidents.
 
 ---
 
-## Key Takeaways
+### 🌦️ Everest Weather Analysis
 
-1. **Aggregate trends exist** but individual deaths remain unpredictable
-2. **Weather is overrated** as a death predictor - altitude sickness kills in good weather
-3. **Commercial support helps navigation** but doesn't prevent physiological failures  
-4. **Machine learning reveals limits** - some outcomes are fundamentally random
-5. **Deaths are declining on Everest** (2020-2025) but not yet proven statistically
+➡️ **[View Page →](Everest-Weather-Analysis)**
 
----
+Analyzes the relationship between **weather conditions and fatal incidents on Everest**, including:
 
-## Navigation
+- Temperature
+- Wind speed
+- Snowfall
+- Precipitation
 
-👉 **Start with [Statistical Analysis](Statistical-Analysis)** to understand the trends  
-👉 **Then explore [Machine Learning](Machine-Learning)** to see prediction attempts  
-👉 **Deep dive into [Weather Analysis](Weather-Analysis)** for surprising findings  
+The analysis explores how environmental conditions influence summit attempts and climbing risk.
 
 ---
 
-*Last Updated: [Today's Date]*  
-*Author: Kerry Wehner*
+### 🤖 Everest Machine Learning
+
+➡️ **[View Page →](Everest-Machine-Learning)**
+
+Applies machine learning models to **Everest fatalities combined with weather data** to explore predictive patterns between:
+
+- Climber characteristics
+- Weather variables
+- Altitude and location
+
+---
+
+### 🧠 Himalayan Machine Learning & Trend Analysis
+
+➡️ **[View Page →](Himalayans-Machine-Learning)**
+
+Expands the analysis across **all major Himalayan peaks**, using regression models and machine learning to investigate:
+
+- Long-term fatality trends
+- Mountain-specific risk patterns
+- Predictive modeling across the full dataset
+
+---
+
+## 🎯 Project Goal
+
+The goal of this project is not simply to catalog mountaineering accidents, but to use **data science and statistical modeling** to better understand:
+
+- Why fatal incidents occur. 
+- How risk changes with altitude and environment. 
+- How modern mountaineering and tourism influence outcomes. 
+
+By combining historical expedition data with machine learning and regression analysis, this project highlights the complex relationship between **altitude, weather, human decision-making, and the rapid growth of high-altitude tourism**.

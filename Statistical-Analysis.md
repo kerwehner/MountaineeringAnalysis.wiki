@@ -74,7 +74,7 @@
 <p data-start="3544" data-end="3667">Different mountains present different risks. The chart below compares causes of death across the five most fatal mountains.</p>
 <p data-start="3669" data-end="3733"><img alt="Grouped Causes by Mountain" data-start="3669" data-end="3733" src="images/groupeddeathbymountain.png"></p>
 
-<p data-start="3735" data-end="3752">Key observations:</p>
+<p data-start="3735" data-end="3752">Key Takeaways:</p>
 <ul data-start="3754" data-end="4161">
 <li data-section-id="49qe5x" data-start="3754" data-end="3919">
 <p data-start="3756" data-end="3919"><strong data-start="3756" data-end="3767">Everest</strong> has the highest number of <strong data-start="3794" data-end="3821">fall-related fatalities</strong>, likely due to crowded routes and technical sections such as the Hillary Step and Khumbu Icefall.</p>
