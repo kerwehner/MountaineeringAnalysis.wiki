@@ -8,7 +8,7 @@ This project analyzes **historical fatalities across major Himalayan peaks** to 
 
 The analysis combines:
 
-- 📊 **[[Statistical-Analysis|Statistical-Analysis]]**
+- 📊 **[[Statistical-Analysis|Statistical Analysis]]**
 - 🌦️ **[[Everest-Weather-Analysis|Everest Weather Analysis]]**
 - 🖥️ **[[Everest-Machine-Learning|Everest Machine Learning]]**
 - 🧠 **[[Himalayans-Machine-Learning|Himalayans Machine Learning]]**
