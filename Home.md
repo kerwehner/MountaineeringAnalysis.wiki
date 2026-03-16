@@ -8,14 +8,14 @@ This project analyzes **historical fatalities across major Himalayan peaks** to 
 
 The analysis combines:
 
-- 📈 **Statistical Exploration**
-- 🌦️ **Weather Analysis**
-- 📉 **Regression Mdeling**
-- 🤖 **Machine Learning**
+- 📈 **[Statistical Analysis](Statistical-Analysis.md)**
+- 🌦️ **[Everest Weather Analysis](Everest-Weather-Analysis.md)**
+- 📉 **[Everest Machine Learning](Everest-Machine-Learning.md)**
+- 🤖 **[Himalayans Machine Learning](Himalayans-Machine-Learning.md)**
 
 Rather than focusing only on individual disasters, the project examines long-term patterns across multiple mountains, including:
 
-Everest • K2 • Annapurna • Makalu • Manaslu • Kangchenjunga • Dhaulagiri • and others.
+• Everest • K2 • Annapurna I • Broad Peak • Cho Oyu • Gasherbrum I • Gasherbrum II • Lhotse • Nanga Parbat • Shishapangma • Makalu • Manaslu • Kangchenjunga • Dhaulagiri I • 
 
 ---
 
@@ -26,7 +26,7 @@ Several consistent themes emerge from the data:
 - 🏔️ Fatal incidents increase dramatically at extreme altitude.
 - ⛅ Many accidents occur during **summit pushes within narrow weather windows**, when climbers are most exposed and exhausted.
 - 👥 **Human factors** such as expedition logistics, crowding, and decision-making often influence outcomes as much as environmental hazards.
-- 📈 The growth of **commercial high-altitude expeditions** has significantly increased the number of climbers attempting major peaks.
+- 📈 The growth of **commercial high-altitude expeditions** has significantly increased the number of climbers attempting major peaks, with less experience.
 
 While weather and terrain remain major risks, the data suggests that mountaineering danger is shaped by a **complex interaction between environment, human behavior, and the expanding scale of modern expeditions**.
 
@@ -91,7 +91,7 @@ Applies machine learning models to **Everest fatalities combined with weather da
 Expands the analysis across **all major Himalayan peaks**, using regression models and machine learning to investigate:
 
 - Long-term fatality trends
-- Mountain-specific risk patterns
+- Mountain specific risk patterns
 - Predictive modeling across the full dataset
 
 ---
