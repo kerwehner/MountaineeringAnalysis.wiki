@@ -8,10 +8,10 @@ This project analyzes **historical fatalities across major Himalayan peaks** to 
 
 The analysis combines:
 
-- 📈 **[Statistical Analysis](Statistical-Analysis.md)**
-- 🌦️ **[Everest Weather Analysis](Everest-Weather-Analysis.md)**
-- 📉 **[Everest Machine Learning](Everest-Machine-Learning.md)**
-- 🤖 **[Himalayans Machine Learning](Himalayans-Machine-Learning.md)**
+- 📈 **[Statistical Analysis](Statistical-Analysis)**
+- 🌦️ **[Everest Weather Analysis](Everest-Weather-Analysis)**
+- 📉 **[Everest Machine Learning](Everest-Machine-Learning)**
+- 🤖 **[Himalayans Machine Learning](Himalayans-Machine-Learning)**
 
 Rather than focusing only on individual disasters, the project examines long-term patterns across multiple mountains, including:
 
@@ -36,14 +36,14 @@ While weather and terrain remain major risks, the data suggests that mountaineer
 
 Explore fatal incidents geographically across Himalayan peaks.
 
-➡️ **[Open Interactive Map](https://github.com/kwehner/MountaineeringAnalysis/blob/main/maps/mountain_deaths_interactive_map.html)**
+➡️ **[Open Interactive Map](https://kwehner.github.io/MountaineeringAnalysis/maps/mountain_deaths_interactive_map.html)**
 
 ---
 
 
 ### 📊 Statistical Analysis
 
-➡️ **[View Page →](Statistical-Analysis.md)**
+➡️ **[View Page →](Statistical-Analysis)**
 
 Examines fatality patterns by:
 
@@ -59,7 +59,7 @@ This section establishes the **baseline statistical patterns** behind Himalayan 
 
 ### 🌦️ Everest Weather Analysis
 
-➡️ **[View Page →](Everest-Weather-Analysis.md)**
+➡️ **[View Page →](Everest-Weather-Analysis)**
 
 Analyzes the relationship between **weather conditions and fatal incidents on Everest**, including:
 
@@ -74,7 +74,7 @@ The analysis explores how environmental conditions influence summit attempts and
 
 ### 🤖 Everest Machine Learning
 
-➡️ **[View Page →](Everest-Machine-Learning.md)**
+➡️ **[View Page →](Everest-Machine-Learning)**
 
 Applies machine learning models to **Everest fatalities combined with weather data** to explore predictive patterns between:
 
@@ -86,7 +86,7 @@ Applies machine learning models to **Everest fatalities combined with weather da
 
 ### 🧠 Himalayan Machine Learning & Trend Analysis
 
-➡️ **[View Page →](Himalayans-Machine-Learning.md)**
+➡️ **[View Page →](Himalayans-Machine-Learning)**
 
 Expands the analysis across **all major Himalayan peaks**, using regression models and machine learning to investigate:
 
