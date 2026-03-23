@@ -32,11 +32,13 @@ While weather and terrain remain major risks, the data suggests that mountaineer
 
 ---
 
-### 🗺️ Interactive Map
+### 🗺️ Interactive Maps
 
-Explore fatal incidents geographically across Himalayan peaks.
+Explore fatal incidents geographically.
 
-➡️ **[Open Interactive Map](https://kerwehner.github.io/MountaineeringAnalysis/maps/mountain_deaths_interactive_map.html)**
+➡️ **[Map of the South East](https://kerwehner.github.io/MountaineeringAnalysis/maps/mountain_deaths_interactive_map.html)**
+
+➡️ **[Map of the World](https://kerwehner.github.io/MountaineeringAnalysis/maps/mountain_deaths_world_map.html)**
 
 ---
 
